@@ -1,0 +1,17 @@
+{
+  "runner_log": "logs/cron-runner.log",
+  "jobs": [
+    {
+      "name": "my-site-cron",
+      "enabled": true,
+      "php": "C:/xampp/php/php.exe",
+      "php_args": ["-q"],
+      "script": "C:/xampp/htdocs/mysite/periodic/cron.php",
+      "script_args": [],
+      "cwd": "C:/xampp/htdocs/mysite/periodic",
+      "every_minutes": 1,
+      "timeout_seconds": 900,
+      "log_file": "logs/my-site-cron.log"
+    }
+  ]
+}
