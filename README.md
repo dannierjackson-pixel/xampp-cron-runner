@@ -1,5 +1,7 @@
 # XAMPP Cron Runner
 
+Runs a real cron job through the PHP server just like online host.
+
 A small cron scheduler for local XAMPP projects on Windows.
 It runs PHP scripts by the PC clock. It does **not** use Windows Task Scheduler,
 and it does **not** need a batch file schedule.
