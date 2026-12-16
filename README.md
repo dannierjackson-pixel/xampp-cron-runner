@@ -9,6 +9,9 @@ and it does **not** need a batch file schedule.
 Use it while you work on CMS sites in `htdocs` that expect a cron job,
 for example Dolphin's `periodic/cron.php`.
 
+May also be used with Xampp to provide an online service from a home based server,
+such as running a local hometown or regional social media site.
+
 ## How it works
 
 The runner is one PHP CLI script. Keep its console window open while you work.
